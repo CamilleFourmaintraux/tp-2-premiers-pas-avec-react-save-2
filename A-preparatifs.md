@@ -35,7 +35,7 @@ Il va vous servir de base pour ce nouveau TP.
 
 	> _**NB2 :** Comme pour le TP1 aussi, si vous préférez **cloner en SSH** pour ne pas avoir à taper votre mot de passe à chaque fois que vous clonerez un TP, renseignez votre clé SSH dans votre [compte utilisateur gitlab](https://gitlab.univ-lille.fr/-/profile/keys) et clonez à partir de cette URL : `git@gitlab.univ-lille.fr:votre-username/tp2.git`_
 
-4. **Ouvrez le projet dans VSCodium** (pour les différentes façons d'ouvrir le projet relisez les [instructions du TP1](https://gitlab.univ-lille.fr/react/tp1/-/blob/cours-iut/A-preparatifs.md?ref_type=heads#a5-ouvrir-le-projet-dans-vscodium) )
+4. **Ouvrez le projet dans VSCodium** (pour les différentes façons d'ouvrir le projet, relisez les [instructions du TP1](https://gitlab.univ-lille.fr/react/tp1/-/blob/cours-iut/A-preparatifs.md?ref_type=heads#a5-ouvrir-le-projet-dans-vscodium) )
 	```bash
 	codium ~/tps-react/tp2
 	```
@@ -62,10 +62,10 @@ Il va vous servir de base pour ce nouveau TP.
 	**C'est important de bien comprendre le code qui vous est fourni car il utilise un certain nombre de syntaxes de base qu'il vous faut maîtriser pour être à l'aise dans la suite du TP** : si des points ne sont pas clairs interrogez votre encadrant.e de TP !
 
 	**Attention : si vous n'aviez pas eu le temps de terminer le précédent TP**, portez une attention toute particulière aux fichiers :
-	- `renderElement.js`
-	- `renderImg.js`
-	- `renderVideoList.js`
-	- et `renderVideoItem.js`
+	- `renderElement.ts`
+	- `renderImg.ts`
+	- `renderVideoList.ts`
+	- et `renderVideoItem.ts`
 
 
 ## A.2. Configuration de Prettier
@@ -237,7 +237,7 @@ Le résultat attendu est le suivant :
 
 > <details><summary>🚧 <em>La page ne s'affiche pas correctement ?</em></summary>
 >
-> _Vérifiez dans la `Console` ou dans l'onglet `Sources` (Chrome) ou `Debugger` (Firefox) qu'l n'y a pas d'erreur JS lorsque la page se charge._
+> _Vérifiez dans la `Console` ou dans l'onglet `Sources` (Chrome) ou `Debugger` (Firefox) qu’il n'y a pas d'erreur JS lorsque la page se charge._
 >
 > _Êtes-vous certain.e par exemple que la page HTML charge bien le bon script ?_
 > </details>
