@@ -26,12 +26,12 @@ Il va vous servir de base pour ce nouveau TP.
 	- entrez comme **nom d'utilisateur** celui de votre encadrant de TP (`@gery.casiez` ou `@thomas.fritsch`)
 	- ... et `"reporter"` comme **rôle**.
 
-3. **Récupérez les fichiers de ce TP grâce à Git : clonez ce repo dans un dossier de votre choix** :
+3. **Récupérez les fichiers de ce TP grâce à Git : clonez votre fork dans un dossier de votre choix** (_dans mon exemple /home/thomas/tps-react/tp2_) :
 	```bash
 	mkdir ~/tps-react
 	git clone https://gitlab.univ-lille.fr/<votre-username>/tp2.git ~/tps-react/tp2
 	```
-	> _**NB1 :** Comme pour le TP1, ici je clone dans mon dossier `/home/thomas/tps-react/tp2`. **Si vous êtes sous Windows faites attention au sens des slashs et au caractère `"~"`** qui représente le dossier de l'utilisateur sur système unix : utilisez **Git bash** (qui comprend cette syntaxe) ou si vous tenez vraiment à utiliser **cmd** ou **powershell** pensez à adapter la commande !_
+	> _**NB1 :** Comme pour le TP1, je clone ici dans mon dossier `/home/thomas/tps-react/tp2`. **Si vous êtes sous Windows faites attention au sens des slashs et au caractère `"~"`** qui représente le dossier de l'utilisateur sur système unix : utilisez **Git bash** (qui comprend cette syntaxe) ou si vous tenez vraiment à utiliser **cmd** ou **powershell** pensez à adapter la commande !_
 
 	> _**NB2 :** Comme pour le TP1 aussi, si vous préférez **cloner en SSH** pour ne pas avoir à taper votre mot de passe à chaque fois que vous clonerez un TP, renseignez votre clé SSH dans votre [compte utilisateur gitlab](https://gitlab.univ-lille.fr/-/profile/keys) et clonez à partir de cette URL : `git@gitlab.univ-lille.fr:votre-username/tp2.git`_
 
@@ -39,8 +39,9 @@ Il va vous servir de base pour ce nouveau TP.
 	```bash
 	codium ~/tps-react/tp2
 	```
+	> _**NB :** Si vous utilisez VSCode, la commande `codium` doit être remplacée par `code`_
 
-5. **Installez les paquets npm nécessaires au projet** notamment [Vite](https://vitejs.dev).<br>
+5. **Installez les paquets npm nécessaires au projet** notamment [Vite](https://vite.dev) et TypeScript.<br>
 	Ouvrez un terminal intégré à VSCodium (<kbd>CTRL</kbd>+<kbd>J</kbd> *(PC)* / <kbd>CMD</kbd>+<kbd>J</kbd> *(Mac)*) et tapez juste :
 	```bash
 	npm install
@@ -117,12 +118,12 @@ Installez l'extension **React Developer Tools** :
 
 <img src="images/readme/header-react.jpg" />
 
-**Comme vu en cours React est une _librairie_ JS.**
+**Comme vu en cours React est une _bibliothèque_ JS.**
 
-Pour l'utiliser dans notre appli on va d'abord devoir récupérer le code de cette librairie. Et pour récupérer une librairie quand on fait du JS de manière sérieuse, c'est **`npm`** qu'on utilise ! \
-Comme nous sommes de gens sérieux, allons-y :
+Pour l'utiliser dans notre appli on va d'abord devoir récupérer le code de cette bibliothèque. Et pour récupérer une bibliothèque quand on fait du JS de manière sérieuse, c'est **`npm`** qu'on utilise ! \
+Comme nous sommes des gens sérieux, allons-y :
 
-1. **Installez la librairie [`react`](https://www.npmjs.com/package/react) avec npm :** Dans le dossier du TP (`à la racine, là où se trouve le package.json`), lancez la commande
+1. **Installez la bibliothèque [`react`](https://www.npmjs.com/package/react) avec npm :** Dans le dossier du TP (`à la racine, là où se trouve le package.json`), lancez la commande
 	```bash
 	npm i react
 	```
@@ -181,9 +182,9 @@ Comme nous sommes de gens sérieux, allons-y :
 	> _**NB :** on utilise ici l'extension de fichier `.jsx` car c'est l'extension supportée par défaut par Vite._ \
 	> _Personnellement je ne suis pas favorable à l'utilisation de cette extension, qui était celle employée lors des toutes premières alpha de React, mais qui avait été depuis délaissée pour revenir à l'extension `.js` (plus logique car on peut tout à faire faire des composants React qui n'utilisent pas de JSX, qui retournent par exemple juste une chaîne de caractères...)._
 	>
-	> _Malheureusement le plugin `@vitejs/plugin-react` [bride l'emploi du Fast Refresh si l'on utilise `.js`](https://github.com/vitejs/vite-plugin-react/issues/155) et n'offre pour le moment aucune possibilité de configuration._
+	> _Malheureusement le plugin `@vitejs/plugin-react` [bride l'emploi du Fast Refresh si l'on utilise `.js`](https://github.com/vitejs/vite-plugin-react/issues/155) (pour des questions de perfs) et n'offre pour le moment aucune possibilité de configuration._
 	>
-	> _En attendant que le plugin évolue, on est donc contraints à utiliser cette extension `.jsx` pour tous nos fichiers contenant du JSX si l'on veut avoir un refresh rapide des composants..._
+	> _En attendant que le plugin évolue (_🤞_), on est donc contraints à utiliser cette extension `.jsx` pour tous nos fichiers contenant du JSX si l'on veut avoir un refresh rapide des composants..._
 
 6. **Enfin, modifiez le fichier `index.html`** pour lui indiquer que c'est ce fichier `src/app.jsx` qui est désormais le point d'entrée.
 
